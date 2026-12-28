@@ -24,4 +24,4 @@ Baixe o projeto e abra o arquivo `index.html` no navegador.
 ## Autora
 
 Maira Alves, estudante de Análise e Desenvolvimento de Sistemas.
-Instagram: [@mairaalvesm](https://instagram.com/mairaalvesm)
+Instagram: [@mairaalvessm](https://instagram.com/mairaalvessm)
